@@ -7,6 +7,8 @@
 <img alt="682563087-9fb8af74-6fe5-4d66-9ffa-b471aba249a2(1)" src="https://github.com/user-attachments/assets/bfa111dc-af1c-4779-8f9f-9c01a234fb8f" width="400" align="right"/>
 </p>
 
+![](https://komarev.com/ghpvc/?username=hehearyouname&label=U・ᴥ・U&color=B783AA) <img width="40" alt="IMG_3829" src="https://github.com/user-attachments/assets/0bf033cd-c156-4b21-a3a6-8422c447cb1c" />
+
 <p align="center">
  <img style="width: px width="1200" height="250" alt="gif-color-changed" src="https://github.com/user-attachments/assets/7661ed2d-f3ba-4397-b4bf-30fa21652223" />
 </p>
