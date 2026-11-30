@@ -113,11 +113,11 @@
 
 <p align="center">
 <a href="https://t.me/hehearyou">
-<img width="100" alt="IMG_3811(1)" src="https://github.com/user-attachments/assets/6c0357c3-12cf-4a87-8787-99ef63bb349f" />
+<img width="50" alt="IMG_3811(1)" src="https://github.com/user-attachments/assets/6c0357c3-12cf-4a87-8787-99ef63bb349f" />
 </a>
 
 <a href="https://steamcommunity.com/id/hehearyou/">
-<img width="100" alt="IMG_3830(1)" src="https://github.com/user-attachments/assets/ba4fd62d-f0f5-4c02-8770-1927eb1ee0aa" />
+<img width="50" alt="IMG_3830(1)" src="https://github.com/user-attachments/assets/ba4fd62d-f0f5-4c02-8770-1927eb1ee0aa" />
 </a>
  </p>
 <table align="center">
