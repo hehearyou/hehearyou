@@ -40,7 +40,7 @@
    <br> [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=27&pause=1000&color=b40e3e&center=true&vCenter=true&width=300&lines=%F0%9D%90%85%F0%9D%90%88%F0%9D%90%8B%F0%9D%90%98%F0%9D%90%80)](https://git.io/typing-svg)
     <br> ♀⠀ ⠀•⠀⠀ 𝟚𝟜 ⠀⠀•⠀⠀ᴇsᴛᴘ ⠀•⠀⠀sᴏ   8 ᴡ 7⠀
       <br>
-     <br> ʙɪᴘᴏʟᴀʀ ᴅɪsᴏʀᴅᴇʀ ⠀⠀•⠀⠀ᴘᴛsᴅ
+     <br> ʙɪᴘᴏʟᴀʀ ᴅɪsᴏʀᴅᴇʀ
      <br>
    <br>  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=100&pause=1000&color=820526EA&center=true&vCenter=true&width=300&lines=%F0%9D%9F%99%F0%9D%9F%A0%2B)](https://git.io/typing-svg)
    <br> ╰─────── • • ─────── ⋆♱⋆ ─────── • • ───────╯
@@ -90,10 +90,12 @@
  ╰┈➤ ᴍᴀʀᴠᴇʟ
 <br>╰┈➤ ʀᴇᴅ ᴅᴇᴀᴅ ʀᴇᴅᴇᴍᴘᴛɪᴏɴ 2
 <br>╰┈➤ ᴛᴇᴀᴍ ꜰᴏʀᴛʀᴇss 2
+<br>╰┈➤ ᴏᴜᴛʟᴀsᴛ 
 <br>╰┈➤ ᴄᴀʟʟ ᴏꜰ ᴅᴜᴛʏ
 <br>╰┈➤ ᴛʜᴇ ᴡᴀʟᴋɪɴɢ ᴅᴇᴀᴅ
 <br>╰┈➤ s.ᴛ.ᴀ.ʟ.ᴋ.ᴇ.ʀ.
 <br>╰┈➤ sᴜᴘᴇʀɴᴀᴛᴜʀᴀʟ
+<br>╰┈➤ ᴅɪsᴄᴏ ᴇʟʏsɪᴜᴍ
 <br>╰┈➤ ʀᴇsɪᴅᴇɴᴛ ᴇᴠɪʟ
 <br>╰┈➤ ᴅᴄ ᴄᴏᴍɪᴄs
 </details>
