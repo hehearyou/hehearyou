@@ -3,16 +3,14 @@
 </p>
 
 
-<h6 align="center">
- 
- ![](https://komarev.com/ghpvc/?username=hehearyouname&label=U・ᴥ・U&color=B783AA) <img width="40" alt="IMG_3829" src="https://github.com/user-attachments/assets/0bf033cd-c156-4b21-a3a6-8422c447cb1c" /> <h6 align="center">
-
-
-
 <p align="center">
 <img alt="682562923-7e8107f3-48fd-49bc-b179-53f2c7b083ff(1)" src="https://github.com/user-attachments/assets/6e5641ee-21a4-4e24-b244-5181e0103383" width="400" align="left"/>
 <img alt="682563087-9fb8af74-6fe5-4d66-9ffa-b471aba249a2(1)" src="https://github.com/user-attachments/assets/bfa111dc-af1c-4779-8f9f-9c01a234fb8f" width="400" align="right"/>
 </p>
+
+<h6 align="center">
+ 
+ ![](https://komarev.com/ghpvc/?username=hehearyouname&label=U・ᴥ・U&color=B783AA) <img width="40" alt="IMG_3829" src="https://github.com/user-attachments/assets/0bf033cd-c156-4b21-a3a6-8422c447cb1c" /> <h6 align="center">
 
 
 <p align="center">
