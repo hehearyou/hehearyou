@@ -1,7 +1,3 @@
-<p align="center">
-<img width="" height="" alt="IMG_2999(2)(1)" src="https://github.com/user-attachments/assets/665b5309-be36-4517-a836-54b108186a43" />
-</p>
-
 <h6 align="center">
  
  ![](https://komarev.com/ghpvc/?username=hehearyouname&label=U・ᴥ・U&color=B783AA) <img width="40" alt="IMG_3829" src="https://github.com/user-attachments/assets/0bf033cd-c156-4b21-a3a6-8422c447cb1c" /> <h6 align="center">
@@ -9,7 +5,10 @@
 <details>
 <summary><strong> <p align="center"> <img width="300" alt="Vrc3Bk17ohB7OcYf-3Xr2sT7x4mx89qLPp3FMbK0RKYHYzo-qz1RIsvVYuHaiCWMSEjMPwfi1r04QB71gmuuL4Jw" src="https://github.com/user-attachments/assets/2ef3615e-3d61-489d-85ff-ca8946135dc1" />
 </p> </strong></summary> 
- 
+
+<p align="center">
+<img width="" height="" alt="IMG_2999(2)(1)" src="https://github.com/user-attachments/assets/665b5309-be36-4517-a836-54b108186a43" />
+</p>
  
 <p align="center">
 <img alt="682562923-7e8107f3-48fd-49bc-b179-53f2c7b083ff(1)" src="https://github.com/user-attachments/assets/6e5641ee-21a4-4e24-b244-5181e0103383" width="400" align="left"/>
@@ -41,7 +40,7 @@
    ☆⚬‿̩͙‿੭✧──────────✧♱✧──────────✧ৎ‿̩͙‿⚬☆
       <br>
    <br> [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=27&pause=1000&color=b40e3e&center=true&vCenter=true&width=300&lines=%F0%9D%90%85%F0%9D%90%88%F0%9D%90%8B%F0%9D%90%98%F0%9D%90%80)](https://git.io/typing-svg)
-    <br> ♀⠀ ⠀•⠀⠀ 𝟚𝟜 ⠀⠀•⠀⠀ᴇsᴛᴘ ⠀•⠀⠀sᴏ   8 ᴡ 7⠀
+    <br> ♀⠀ ⠀•⠀⠀ᴇsᴛᴘ ⠀•⠀⠀sᴏ   8 ᴡ 7⠀
       <br>
      <br> ʙɪᴘᴏʟᴀʀ ᴅɪsᴏʀᴅᴇʀ
      <br>
