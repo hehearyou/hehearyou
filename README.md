@@ -17,7 +17,8 @@
 
 
    <br>
-  <img  alt="20811163765476" src="https://github.com/user-attachments/assets/46ffe34d-6873-4554-a3b1-eb990562223e" width="400" align="left"/>
+ <img alt="animation" src="https://github.com/user-attachments/assets/57927bdf-6340-4543-bfea-8c14c06b11ec" width="400" align="left"/>
+
 
 
   <br> 
