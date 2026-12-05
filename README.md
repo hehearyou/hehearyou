@@ -34,12 +34,12 @@
   <br>
    <br>
  
-   ☆⚬‿̩͙‿੭✧───────✧♱✧───────✧ৎ‿̩͙‿⚬☆
+  $\color{#bfbfbf}\textsf{☆⚬‿̩͙‿੭✧───────✧♱✧───────✧ৎ‿̩͙‿⚬☆}$
  <br> ♀⠀ ⠀•⠀⠀ᴇsᴛᴘ ⠀•⠀⠀sᴏ   8 ᴡ 7⠀
       <br>
-     <br> ʙɪᴘᴏʟᴀʀ ᴅɪsᴏʀᴅᴇʀ
+     <br> $\color{#bfbfbf}\textsf{ʙɪᴘᴏʟᴀʀ ᴅɪsᴏʀᴅᴇʀ}$
    <br>  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=100&pause=1000&color=820526EA&center=true&vCenter=true&width=300&lines=%F0%9D%9F%99%F0%9D%9F%A0%2B)](https://git.io/typing-svg)
-   <br> ╰───── • • ────── ⋆♱⋆ ────── • • ─────╯
+   <br> $\color{#bfbfbf}\textsf{╰───── • • ────── ⋆♱⋆ ────── • • ─────╯}$
 </p>
   </th>
   </tr>
