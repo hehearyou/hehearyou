@@ -17,7 +17,7 @@
 
 
    <br>
-<img alt="IMG_4053(1)" src="https://github.com/user-attachments/assets/68d193b3-23c5-44bf-9617-1dc5f1150990" width="400" align="left"/>
+<img alt="IMG_4053(1)" src="https://github.com/user-attachments/assets/68d193b3-23c5-44bf-9617-1dc5f1150990" width="450" align="left"/>
 
 
   <br> 
@@ -34,14 +34,12 @@
   <br>
    <br>
  
-   ☆⚬‿̩͙‿੭✧──────────✧♱✧──────────✧ৎ‿̩͙‿⚬☆
-
+   ☆⚬‿̩͙‿੭✧───────✧♱✧───────✧ৎ‿̩͙‿⚬☆
  <br> ♀⠀ ⠀•⠀⠀ᴇsᴛᴘ ⠀•⠀⠀sᴏ   8 ᴡ 7⠀
       <br>
      <br> ʙɪᴘᴏʟᴀʀ ᴅɪsᴏʀᴅᴇʀ
-     <br>
    <br>  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=100&pause=1000&color=820526EA&center=true&vCenter=true&width=300&lines=%F0%9D%9F%99%F0%9D%9F%A0%2B)](https://git.io/typing-svg)
-   <br> ╰─────── • • ─────── ⋆♱⋆ ─────── • • ───────╯
+   <br> ╰───── • • ────── ⋆♱⋆ ────── • • ─────╯
 </p>
   </th>
   </tr>
