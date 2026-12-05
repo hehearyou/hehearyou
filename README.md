@@ -67,7 +67,7 @@
 
 <details>
 
-  <summary><strong>  $\color{#f85888}{\texttt{dni ⌖}}$ </strong></summary> 
+  <summary><strong>  $\color{#9b0049}{\texttt{dni ⌖}}$ </strong></summary> 
 
   <br>
 
@@ -82,7 +82,7 @@
 
 <details>
 
-  <summary><strong>  $\color{#f85888}{\texttt{fandoms ⌖}}$ </strong></summary> 
+  <summary><strong>  $\color{#9b0049}{\texttt{fandoms ⌖}}$ </strong></summary> 
  ╰┈➤ ᴍᴀʀᴠᴇʟ
 <br>╰┈➤ ʀᴇᴅ ᴅᴇᴀᴅ ʀᴇᴅᴇᴍᴘᴛɪᴏɴ 2
 <br>╰┈➤ ᴛᴇᴀᴍ ꜰᴏʀᴛʀᴇss 2
@@ -97,7 +97,7 @@
 </details>
    
 <details>
-  <summary><strong> $\color{#f85888}{\texttt{kins ⌖}}$ </strong></summary>
+  <summary><strong> $\color{#9b0049}{\texttt{kins ⌖}}$ </strong></summary>
 
  <p align="center">
   <img width="300" alt="1yiGNfjM6OnfU1SlpkSWcUFHBWwuvmqK8Syqo2kmIW6psTIpIrOh46fcXMqihSJEKTkFzaJZXd73_Pj7cNY5m5FI(1)" src="https://github.com/user-attachments/assets/d74deb36-973c-4d42-96b9-ce1acdade3b1" />
