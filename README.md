@@ -3,7 +3,8 @@
  ![](https://komarev.com/ghpvc/?username=hehearyouname&label=U・ᴥ・U&color=B783AA) <img width="40" alt="IMG_3829" src="https://github.com/user-attachments/assets/0bf033cd-c156-4b21-a3a6-8422c447cb1c" /> <h6 align="center">
 
 <details>
-<summary><strong> <p align="center"> <img width="300" alt="Vrc3Bk17ohB7OcYf-3Xr2sT7x4mx89qLPp3FMbK0RKYHYzo-qz1RIsvVYuHaiCWMSEjMPwfi1r04QB71gmuuL4Jw" src="https://github.com/user-attachments/assets/2ef3615e-3d61-489d-85ff-ca8946135dc1" />
+<summary><strong> <p align="center"> <img width="300" alt="UHyNb3mQoGdVomX_NAOuO4ddRfVSBUpbWDrMStD_gQwm1UVlq6aPCCAKr3h83IZIfZ5BckGd1AdUHobOPo2NbIs14WnSMg" src="https://github.com/user-attachments/assets/39e8fe63-f57c-4d36-9165-783b9d867df9" />
+
 </p> </strong></summary> 
  
 <p align="center">
